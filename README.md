@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mohsin Abid — Flutter & Full-Stack Developer
 
-<!--
-**zemotify415-cyber/zemotify415-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build production mobile apps with Flutter, Firebase and Supabase. My main project portfolio: https://github.com/MohsinSurani7
 
-Here are some ideas to get you started:
+## 🛒 Premium Flutter Templates — Gumroad Store
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Production-grade app templates built from my own shipped apps. Full source code, backend schema and step-by-step setup guides included.
+
+### 📱 ClipFlow — Flutter Short Video App Template (TikTok Clone) — $49
+
+Complete TikTok-style short video app: Flutter source + Supabase backend, real For You algorithm, publishing with on-device compression, comments, follows, DMs, live streams & gifts.
+
+👉 https://mohsinabid.gumroad.com/l/clipflow-flutter-template
+
+### 🚕 RideBook — Flutter Ride-Hailing App Template (Uber / inDrive Style) — $79
+
+Rider + Driver + Admin in one codebase: fare bidding, live tracking, trip chat, wallets, driver verification. Firebase + Supabase, free maps (no Google Maps key needed).
+
+👉 https://mohsinabid.gumroad.com/l/ridebook-flutter-template
+
+**Full store:** https://mohsinabid.gumroad.com/
